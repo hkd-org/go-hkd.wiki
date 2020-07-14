@@ -1,9 +1,9 @@
 ```
 $ geth help
 NAME:
-   geth - the go-etherzero command line interface
+   geth - the go-hkd command line interface
 
-   Copyright 2013-2018 The go-etherzero Authors
+   Copyright 2013-2020 The go-hkd Authors
 
 USAGE:
    geth [options] command [command options] [arguments...]
@@ -31,12 +31,12 @@ COMMANDS:
    monitor           Monitor and visualize node metrics
    removedb          Remove blockchain and state databases
    version           Print version numbers
-   wallet            Manage Etherzero presale wallets
+   wallet            Manage hkd presale wallets
    help, h           Shows a list of commands or help for one command
    
 ETHEREUM OPTIONS:
   --config value                    TOML configuration file
-  --datadir "/home/ligi/.etherzero"  Data directory for the databases and keystore
+  --datadir "/home/ligi/.hkd"  Data directory for the databases and keystore
   --keystore                        Directory for the keystore (default = inside the datadir)
   --nousb                           Disables monitoring for and managing USB hardware wallets
   --networkid value                 Network identifier (integer, 1=Frontier, 2=Morden (disused), 3=Ropsten, 4=Rinkeby) (default: 1)
@@ -161,5 +161,5 @@ MISC OPTIONS:
   
 
 COPYRIGHT:
-   Copyright 2013-2018 The go-etherzero Authors
+   Copyright 2013-2020 The go-hkd Authors
 ```
