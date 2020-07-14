@@ -52,7 +52,7 @@ E.g:
 
 ![image](https://github.com/hkd-org/issue-token/images/3.png)
 
-### 3.Deploy the contract in [MyHkdWallet] (https://wallet.hkdchain.com)
+### 3.Deploy the contract in [MyHkdWallet](https://wallet.hkdchain.com)
 
 * Step 1: Enter the deployment contract page
 
