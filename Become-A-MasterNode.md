@@ -7,7 +7,7 @@ git clone https://github.com/hkd-org/go-hkd
 you have to wait until “ checking out files: 100%(xx/xx), done”appears, and then input below command:
 
 ```
-cd go-etherzero
+cd go-hkd
 
 make geth
 ```
@@ -17,7 +17,7 @@ Wait for another 30sec, until” Run “/root/go-hkd/build/bid/geth” to launch
 Continue to input below command:
 
 ```
-nohup /root/go-etherzero/build/bin/geth --syncmode full --masternode &
+nohup /root/go-hkd/build/bin/geth --syncmode full --masternode &
 ```
 
 wait until “ nohup: ignoring input and appending output to ‘nohup.out’ turns up, it means it’s successfully launched but if you want to check whether it’s launched successfully, please input below command:
@@ -33,7 +33,7 @@ If two line of code start with “root xxx”, it means successful launch.
 By getting access to Hkdchain Console, we are easily getting more know the detailed data of Hkdchain Masternode, please input below command:
 
 ```
-/root/go-etherzero/build/bin/geth attach
+/root/go-hkd/build/bin/geth attach
 ```
 
 Please wait until “ welcome to the Geth Javascript console”, it’s accessed successfully, and then input below code to check masternode data.
@@ -62,10 +62,10 @@ After confirming the correctness, send the transaction.
 
 * Set up Masternode mining Mode
 
-First get access to Etherzero Geth and go into Console, and then input below command:
+First get access to HkdChain Geth and go into Console, and then input below command:
 
 ```
-/root/go-etherzero/build/bin/geth attach
+/root/go-hkd/build/bin/geth attach
 ```
 
 * Set up Mining address. Here please replace your own ETZ address in below command:
