@@ -1,4 +1,4 @@
-This is the Wiki for the official Hkdchain golang implementation. 
+This is the Wiki for the official HkdChain golang implementation. 
 
 * [Become A MasterNode](https://github.com/hkd-org/go-hkd/wiki/Become-A-MasterNode)
 * [Building HkdChain](https://github.com/hkd-org/go-hkd/wiki/Building-HkdChain)
