@@ -1,6 +1,6 @@
 ## Before issuing a token, you need to prepare the following:
 
-1.Prepare an address that holds native HKD tokens (sufficient power)
+1.Prepare an address that holds native HKD tokens (sufficient [power](https://github.com/hkd-org/go-hkd/wiki/Power))
 
 2.Information about token issuance (abbreviated full name, total issuance, decimal places)
 
